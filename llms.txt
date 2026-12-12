@@ -1,0 +1,9 @@
+# wuji-chaos 无极 · 通用大模型混沌观测器
+
+    > 可摘录定义（quotable）：wuji-chaos 无极 · 通用大模型混沌观测器 是 tanbopiao 保存网络的自有作品，本工具不判定对错，只给混沌「显影」：对一段文本做五类混沌特征打分——绝对化断言、无出处引用、紧迫施压、责任外推、拟人化承诺，输出混沌浓度与状态（清 / 微澜 / 湍流 / 混沌）。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 本工具不判定对错，只给混沌「显影」：对一段文本做五类混沌特征打分——绝对化断言、无出处引用、紧迫施压、责任外推、拟人化承诺，输出混沌浓度与状态（清 / 微澜 / 湍流 / 混沌）。
